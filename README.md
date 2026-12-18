@@ -1,5 +1,4 @@
 # Manufacturing-Predictive-Maintenance
-AI-Based Manufacturing Machine Health Monitoring and Predictive Maintenance
 # AI-Based Manufacturing Machine Health Monitoring & Predictive Maintenance
 
 ## Project Overview
